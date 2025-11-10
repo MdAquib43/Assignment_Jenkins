@@ -1,0 +1,81 @@
+# Git Basics
+
+git init                       # Initialize a new Git repository
+git clone <repository_url>      # Clone an existing repository
+git status                      # Show the status of your files (modified, staged, etc.)
+git config --list               # List all Git configurations
+
+# File Operations
+
+git add <file_name>             # Track a new file (add to staging)
+git add .                       # Stage all modified files
+git reset <file_name>           # Unstage a file
+git commit -m "message"         # Commit changes with a message
+git log                         # View the commit history
+
+# Branching & Merging
+
+git branch                      # List all branches
+git branch <branch_name>        # Create a new branch
+git checkout <branch_name>      # Switch to an existing branch
+git checkout -b <branch_name>   # Create and switch to a new branch
+git branch -d <branch_name>     # Delete a local branch
+git merge <branch_name>         # Merge another branch into your current branch
+git rebase <branch_name>        # Rebase your branch onto another branch
+
+# Remote Repositories
+
+git remote add origin <url>     # Add a remote repository
+git remote -v                   # View remote repository URL
+git fetch origin                # Fetch changes from a remote repository
+git pull origin <branch_name>   # Pull changes from a remote branch
+git push origin <branch_name>   # Push changes to a remote repository
+git push -u origin <branch_name> # Push a new branch to the remote repository
+git push origin --delete <branch_name> # Delete a branch from the remote
+
+# Viewing Changes
+
+git diff                        # Show changes in working directory
+git diff <file_name>            # Show changes in a specific file
+git show <commit_hash>          # Show changes in a specific commit
+
+# Undoing Changes
+
+git checkout -- <file_name>     # Undo changes in a specific file
+git reset --hard HEAD~1         # Undo the last commit
+git reset <file_name>           # Unstage a file (without discarding changes)
+git revert <commit_hash>        # Revert a commit and create a new commit
+
+# Stashing Changes
+
+git stash                       # Stash changes temporarily
+git stash list                  # List all stashes
+git stash apply                 # Apply the latest stash
+git stash pop                   # Apply and remove the latest stash
+git stash apply stash@{<index>} # Apply a specific stash
+
+# Tags
+
+git tag <tag_name>              # Create a new tag
+git push origin <tag_name>      # Push a tag to the remote repository
+git tag                         # List all tags
+git tag -d <tag_name>           # Delete a local tag
+
+# Logs and History
+
+git log                         # View commit history
+git log --oneline               # View commit history in a compact format
+git log --graph --oneline --all # View commit history with graph
+git log --graph --oneline       # View commit history in graph format
+
+# Git Configuration
+
+git config --global --list      # View global Git configuration
+git config --global user.name "Your Name"  # Set global username
+git config --global user.email "your.email@example.com"  # Set global email
+
+# Clean up
+
+git clean -f                   # Remove untracked files
+git clean -fd                  # Remove untracked files and directories
+
